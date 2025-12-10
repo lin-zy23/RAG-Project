@@ -1,0 +1,11 @@
+openai>=1.0.0
+streamlit>=1.30.0
+numpy
+scipy
+requests
+sentence-transformers
+faiss-cpu
+langchain-community
+langchain-text-splitters
+docx2txt
+tqdm
