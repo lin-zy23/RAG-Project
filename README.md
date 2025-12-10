@@ -1,7 +1,7 @@
 # 📚 Traditional RAG vs Agentic RAG
 
-> * **Traditional RAG**：单次检索 + 文档增强 + 回答。
-> * **Agentic RAG**：多轮自主规划 + 工具调用（本地检索 / Python 计算 / Web 搜索）。
+> * **Traditional RAG**：单次检索 + 文档增强 + 回答
+> * **Agentic RAG**：多轮自主规划 + 工具调用（本地检索 / Python 计算 / Web 搜索）
 
 ## 📁 项目结构
 
@@ -10,15 +10,12 @@ rag_project
 ├── data/
 │   ├── base_corpus/        # 内置默认知识库
 │   └── uploads/            # 用户上传文件存放目录
-│
 ├── evaluation/             # 自动化评测模块
 │   ├── evaluator.py
 │   └── tasks.py
-│
 ├── rag/
 │   ├── agentic_rag.py      # Agentic RAG（多轮工具调用）
 │   └── traditional_rag.py  # Traditional RAG（单轮检索）
-│
 ├── app_streamlit.py        # Streamlit 可视化界面
 ├── config.py               # 全局配置（模型、路径、参数等）
 ├── data_loader.py          # 文档加载与切分
@@ -31,8 +28,8 @@ rag_project
 ## 📥 克隆仓库
 
 ```bash
-git clone https://github.com/lin-zy23/AgenticRAG.git
-cd AgenticRAG
+git clone https://github.com/lin-zy23/RAG-Project.git
+cd RAG-Project
 ```
 
 ## 📦 安装依赖
