@@ -3,6 +3,8 @@
 > * **Traditional RAG**：单次检索 + 文档增强 + 回答
 > * **Agentic RAG**：多轮自主规划 + 工具调用（本地检索 / Python 计算 / Web 搜索）
 
+![](assets/pipeline.png)
+
 ## 📁 项目结构
 
 ```
