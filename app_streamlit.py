@@ -93,8 +93,8 @@ for msg in st.session_state.chat_history:
             trace = msg.get("trace")
             if trace:
                 with st.expander("Details", expanded=False):
-                    for step in trace.get("steps", []):
-                        st.markdown(f"**Tool：{step['tool_name']}**")
+                    for i, step in enumerate(trace.get("steps", [])):
+                        st.markdown(f"**[Step {i+1}] Tool：{step['tool_name']}**")
                         st.json(step.get("tool_args", {}))
                         st.text(step.get("tool_output", ""))
             
